@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" th:href="@{/css/styles.css}" type="text/css" />
+    <title>客戶資料</title>
+</head>
+<body>
+    <div style="text-align:center;">
+        <h3>客戶資料</h3>
+
+        <a th:href="@{/customers}">顯示客戶資料</a><br>
+        <a th:href="@{/insertCustomer}">新增客戶資料</a><br>
+        <hr>
+        <a th:href="@{/}">回首頁</a><br>
+        <hr>
+    </div>
+</body>
+</html>
